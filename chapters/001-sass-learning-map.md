@@ -108,3 +108,7 @@ The selector compiles to `.button` and `.button:hover`. The token makes the base
 ## Check your understanding
 
 Sass source is compiled to CSS. SCSS is brace-based, Sass syntax is indentation-based, and the `&` refers to the enclosing selector. Start with small reusable patterns and keep generated CSS inspectable.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass variables](https://sass-lang.com/documentation/variables/); [Sass maps](https://sass-lang.com/documentation/values/maps/)

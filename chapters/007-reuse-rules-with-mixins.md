@@ -125,3 +125,7 @@ The mixin parameters vary the colors. The nested focus selector compiles indepen
 ## Check your understanding
 
 Mixins package declarations for reuse. Parameters customize them, defaults make common calls shorter, and `@content` lets a caller supply nested rules. Keep mixins small and purposeful.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass mixins](https://sass-lang.com/documentation/at-rules/mixin/); [Sass @use](https://sass-lang.com/documentation/at-rules/use/)

@@ -142,3 +142,7 @@ The selector value becomes `.link.is-active`. The relationship check is true bec
 - I can compile and inspect the generated stylesheet.
 
 If an item is uncertain, return to that chapter and repeat its solved challenge with different values.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass language guide](https://sass-lang.com/guide/)

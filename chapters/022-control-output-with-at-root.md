@@ -127,3 +127,7 @@ The compiled selector is `.is-active .menu-item`, which lets a state class on a 
 ## Check your understanding
 
 `@at-root` gives precise control over selector and at-rule nesting. Use it for a specific output requirement, inspect the compiled CSS, and choose a plain top-level rule when that communicates the relationship better.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass language guide](https://sass-lang.com/guide/)

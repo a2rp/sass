@@ -101,3 +101,7 @@ The button uses a darker hover shade. The notice uses a light tint. The text col
 ## Check your understanding
 
 Use the `sass:color` module and prefer scale or adjust over older global helpers. Color functions create compile-time values, but human readability and contrast still need to be checked.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass language guide](https://sass-lang.com/guide/)

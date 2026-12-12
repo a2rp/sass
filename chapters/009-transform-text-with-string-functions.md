@@ -89,3 +89,7 @@ The pseudo-element content is `"QUIET MODE"`, and the custom property becomes `1
 ## Check your understanding
 
 Load `sass:string` with `@use`. Functions such as `string.length` and `string.slice` operate at compile time. Remember that positions start at 1, and use interpolation when a Sass result must become part of a CSS text value.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass mixins](https://sass-lang.com/documentation/at-rules/mixin/); [Sass @use](https://sass-lang.com/documentation/at-rules/use/)

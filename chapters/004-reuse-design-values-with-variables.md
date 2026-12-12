@@ -121,3 +121,7 @@ The shared values keep both components consistent. The math module provides expl
 ## Check your understanding
 
 Use Sass variables for compile-time design tokens, CSS custom properties for runtime values, and `!default` for configurable defaults. Name variables by their role and keep generated CSS easy to inspect.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass variables](https://sass-lang.com/documentation/variables/); [Sass maps](https://sass-lang.com/documentation/values/maps/)

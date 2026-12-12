@@ -119,3 +119,7 @@ The valid call returns `#20242b`. A call with `theme-color(ocean)` stops compila
 ## Check your understanding
 
 Good diagnostics prevent silent mistakes. Stop for invalid inputs, warn about supported but discouraged choices, and use debug output to inspect values during development.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass language guide](https://sass-lang.com/guide/)

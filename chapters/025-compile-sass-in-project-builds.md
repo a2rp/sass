@@ -156,3 +156,7 @@ Run `npm run styles:dev` while editing. Run `npm run build` to produce compresse
 ## Check your understanding
 
 Use one documented entry point, pin the compiler through the project dependency lock, and keep development and production commands repeatable. Decide deliberately whether compiled CSS and source maps belong in the repository or deployment output.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass language guide](https://sass-lang.com/guide/)

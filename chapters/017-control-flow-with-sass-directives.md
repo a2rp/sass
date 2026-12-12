@@ -134,3 +134,7 @@ $spacing: (1: 0.25rem, 2: 0.5rem, 3: 1rem);
 ## Check your understanding
 
 Use `@if` to choose among alternatives, `@each` to visit collection items, and `@for` for a known numeric sequence. Reach for `@while` only when the stopping condition is clearer than a fixed range. Check the compiled CSS to ensure the generated rules are intentional.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass language guide](https://sass-lang.com/guide/)

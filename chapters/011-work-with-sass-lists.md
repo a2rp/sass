@@ -84,3 +84,7 @@ The result includes `.gap-1` with 0.25rem, `.gap-2` with 0.5rem, and `.gap-3` wi
 ## Check your understanding
 
 Lists preserve order and have either space, comma, or bracket structure. Use `sass:list` helpers for reading and building them, and use maps when each value needs a descriptive key.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass language guide](https://sass-lang.com/guide/)

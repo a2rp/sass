@@ -108,3 +108,7 @@ Each theme produces a class with the appropriate foreground and background.
 ## Check your understanding
 
 Maps give meaningful names to values. Use `sass:map` functions to query or update keys, and use `@each` to generate variants while keeping each key paired with its value.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass variables](https://sass-lang.com/documentation/variables/); [Sass maps](https://sass-lang.com/documentation/values/maps/)

@@ -88,3 +88,7 @@ The gap compiles to 4px, and the custom property contains 41.66667% (rounded for
 ## Check your understanding
 
 Use `sass:math` for compile-time numeric helpers. Prefer `math.div` for numeric division, keep units compatible, and leave calculations to CSS when they depend on runtime viewport or element dimensions.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass mixins](https://sass-lang.com/documentation/at-rules/mixin/); [Sass @use](https://sass-lang.com/documentation/at-rules/use/)

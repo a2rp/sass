@@ -176,3 +176,7 @@ Sass omits the null border and shadow declarations for `.plain`. `.outlined` rec
 ## Check your understanding
 
 Sass values include numbers, strings, colors, Booleans, null, lists, maps, and calculations. Know which values are truthy, use `null` for optional output, and inspect types when building reusable Sass APIs.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass language guide](https://sass-lang.com/guide/)

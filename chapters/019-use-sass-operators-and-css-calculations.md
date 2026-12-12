@@ -144,3 +144,7 @@ The minimum gap is 0.5rem, the maximum is 1.5rem, and the preferred gap grows wi
 ## Check your understanding
 
 Use Sass arithmetic for values fully known during compilation. Use CSS calculations for viewport, custom-property, and other browser-dependent values. Add parentheses to make formulas and Boolean conditions easy to inspect.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass language guide](https://sass-lang.com/guide/)

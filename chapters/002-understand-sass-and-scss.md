@@ -133,3 +133,7 @@ The `&` joins `.is-new` to `.tag`; it does not add a descendant space.
 ## Check your understanding
 
 Sass is compiled ahead of browser use. SCSS uses familiar CSS punctuation, while indented Sass relies on indentation. Variables, nesting, and mixins make authoring more expressive, but the final artifact remains CSS.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass language guide](https://sass-lang.com/guide/)

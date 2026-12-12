@@ -192,3 +192,7 @@ Consumers see only the selected API through `ui`, and can read the map with the 
 ## Check your understanding
 
 Use `@use` for explicit dependencies, `@forward` to define a public entry point, and private member names for internal details. Configure `!default` values once at the module boundary and keep load paths and module names predictable.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass mixins](https://sass-lang.com/documentation/at-rules/mixin/); [Sass @use](https://sass-lang.com/documentation/at-rules/use/)

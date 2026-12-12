@@ -89,3 +89,7 @@ The placeholder itself is absent from CSS. Both status classes receive the share
 ## Check your understanding
 
 Use `@extend` to share selector rules only when the semantic relationship is real. A placeholder avoids a standalone base rule. Use a mixin for flexible declaration reuse and verify the selector groups that Sass emits.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass mixins](https://sass-lang.com/documentation/at-rules/mixin/); [Sass @use](https://sass-lang.com/documentation/at-rules/use/)

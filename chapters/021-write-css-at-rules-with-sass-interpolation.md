@@ -179,3 +179,7 @@ The base card remains stacked. A browser that supports grid and container querie
 ## Check your understanding
 
 Sass organizes and generates the at-rule blocks, but browser CSS rules still run in the browser. Use interpolation only where values must become part of CSS text, and keep generated names and nesting understandable.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass language guide](https://sass-lang.com/guide/)

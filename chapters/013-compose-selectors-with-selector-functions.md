@@ -93,3 +93,7 @@ The generated selectors are `.form .control:disabled` and `.link.is-active`. Int
 ## Check your understanding
 
 Selector functions manipulate selector values, not DOM elements. Use `nest` for a descendant relationship and `append` for one element matching joined selectors. Keep this advanced feature isolated behind clear abstractions.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass mixins](https://sass-lang.com/documentation/at-rules/mixin/); [Sass @use](https://sass-lang.com/documentation/at-rules/use/)

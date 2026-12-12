@@ -126,3 +126,7 @@ The emitted selectors are `.product-card`, `.product-card__name`, `.product-card
 ## Check your understanding
 
 Nesting should make relationships clearer. Use `&` for states and joined class names, keep selector depth shallow, and inspect the compiled selector when unsure.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass language guide](https://sass-lang.com/guide/)

@@ -143,3 +143,7 @@ Write a helper that accepts positive unitless steps and returns a rem value. Rej
 ## Check your understanding
 
 Keep custom functions small, give arguments clear meanings, validate important assumptions, and return one predictable kind of value. Use a mixin when the goal is to output a set of CSS rules.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass mixins](https://sass-lang.com/documentation/at-rules/mixin/); [Sass @use](https://sass-lang.com/documentation/at-rules/use/)

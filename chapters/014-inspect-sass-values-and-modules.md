@@ -87,3 +87,7 @@ Because $gap is a number, compilation continues and emits a one-rem gap. If it w
 ## Check your understanding
 
 Introspection is a tool for Sass libraries and validation, not a requirement for everyday styles. Use namespaced `sass:meta` functions and prefer direct, explicit code when the value or function is already known.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass mixins](https://sass-lang.com/documentation/at-rules/mixin/); [Sass @use](https://sass-lang.com/documentation/at-rules/use/)

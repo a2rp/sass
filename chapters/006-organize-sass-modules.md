@@ -124,3 +124,7 @@ The project configures the accent while retaining the module's default spacing. 
 ## Check your understanding
 
 Partials keep related source together. `@use` loads modules with a namespace, `@forward` exposes a deliberate API, and `@import` is a legacy approach to migrate from in new Sass code.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass mixins](https://sass-lang.com/documentation/at-rules/mixin/); [Sass @use](https://sass-lang.com/documentation/at-rules/use/)

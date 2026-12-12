@@ -109,3 +109,7 @@ The build command is repeatable, and the HTML page loads the CSS output.
 ## Check your understanding
 
 Install Sass as a development dependency, compile `.scss` to `.css`, and point HTML at the output. Use a watcher during development and a deliberate build command for generated assets.
+
+## References
+
+- [Sass documentation](https://sass-lang.com/documentation/); [Sass language guide](https://sass-lang.com/guide/)
